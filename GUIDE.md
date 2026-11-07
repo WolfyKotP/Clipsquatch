@@ -294,6 +294,10 @@ Restart Clipsquatch from the tray (right click → Quit, then open it again). If
 
 Settings → Recording → **Quality** (Balanced is a good start), **Clip resolution** and **Frame rate**.
 
+### Clips or screenshots look too bright or washed out
+
+This happens with HDR turned on in Windows, and Clipsquatch corrects it by itself from version 0.5.18. If they're still too bright or too dark, check **Windows Settings → System → Display → HDR → SDR content brightness**: Clipsquatch uses that setting so normal white comes out white.
+
 ### Send feedback
 
 **Settings → General → Send feedback**. Write what happened, then **Copy report** or **Save as a file**, and send it over, or open an [issue](https://github.com/WolfyKotP/Clipsquatch/issues). The report has the app version and the end of its logs; keys, logins and your Windows user name are left out.
