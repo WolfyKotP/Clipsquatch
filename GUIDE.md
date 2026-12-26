@@ -219,7 +219,9 @@ Paste a Discord webhook in **Settings → Accounts** (Discord: Server Settings �
 ### Upload pictures and videos from your PC
 
 - **Add from PC…** (library toolbar), or drag files from File Explorer onto the Clipsquatch window. They're copied into your library and, with the box ticked, uploaded with the links copied.
-- **Right-click upload:** turn on **Settings → General → Upload from the right-click menu**. Then right-click pictures or videos in File Explorer → **Upload with Clipsquatch** (on Windows 11, under **Show more options**). The links are copied and a popup tells you when it's done.
+- **Right-click upload:** turn on **Settings → General → Upload from the right-click menu**. Then right-click pictures or videos in File Explorer → **Upload with Clipsquatch**. The links are copied and a popup tells you when it's done.
+  - On Windows 11 it's in the main menu. The first time you turn it on, Windows asks for permission once, so this PC trusts Clipsquatch's own certificate (Windows needs that before showing an app in that menu). If you say no, it's still under **Show more options**.
+  - Windows lists it under **Settings → Personalisation → Context menu → App extensions**, where you can hide it.
 
 ### Bringing in uploads from before
 
@@ -289,6 +291,10 @@ Add the game in **Settings → Games → Extra games** (the name of its `.exe`),
 ### "Recording keeps failing"
 
 Restart Clipsquatch from the tray (right click → Quit, then open it again). If it keeps happening, send feedback (below).
+
+### A clip goes black when I jump around in it
+
+Clips edited with a version before 0.5.20 can do this. Open the clip in the editor and press **Repair** in the message at the bottom. The old file goes to the Recycle Bin.
 
 ### Clips are blurry or too big
 
