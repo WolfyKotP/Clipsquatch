@@ -212,6 +212,10 @@ Select clips and screenshots → **Share page** makes one public page with all o
 
 Paste a Discord webhook in **Settings → Accounts** (Discord: Server Settings → Integrations → Webhooks → New Webhook → Copy URL). Then links can be posted straight to a channel.
 
+### Leaving voices out
+
+Next to **Upload & get link** in the editor, choose whose voices the upload has: everyone, without friends, without you, or nobody. **Settings → Uploads → Voices in uploads** sets it for every upload. It uses the separate sound tracks, so a clip without them isn't uploaded rather than letting a voice through. Other sound that was playing, like music, is left out as well. Your mic can still pick friends up if you use speakers.
+
 ### Auto-upload
 
 **Settings → Uploads → Upload clips automatically**: every clip you save, or every clip you star, optionally only for some games and also posted to Discord. Off unless you turn it on.
@@ -269,6 +273,10 @@ Your clips go to **Videos\Clipsquatch** unless you choose another folder (Settin
 
 ---
 
+### Keep it light
+
+**Settings → General → Keep it light** lists everything Clipsquatch does by itself besides recording, each with a switch, and one switch for the lot. Turning the lot off keeps your choices for later. **Editor sections** hides parts of the editor you don't use.
+
 ## 11. Updates
 
 Clipsquatch checks for new versions by itself. When one is out, an **Update** button appears at the top: click it, and it downloads, installs and restarts in a few seconds. You can also check in **Settings → General → Updates**.
@@ -291,6 +299,14 @@ Add the game in **Settings → Games → Extra games** (the name of its `.exe`),
 ### "Recording keeps failing"
 
 Restart Clipsquatch from the tray (right click → Quit, then open it again). If it keeps happening, send feedback (below).
+
+### Is it set up right?
+
+**Settings → General → Help → Check my set-up** records 7 seconds and tells you whether it can see the game and hear the game, your friends and you.
+
+### Friends can't be heard in a clip
+
+Clips from before 0.5.22 can lack Discord in their main sound, if it played on another sound device. Open the clip and press **Fix the sound** in the message at the bottom.
 
 ### A clip goes black when I jump around in it
 
